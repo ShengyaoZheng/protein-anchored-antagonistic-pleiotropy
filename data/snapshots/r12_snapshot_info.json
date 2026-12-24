@@ -1,0 +1,15 @@
+{
+  "file": "data/snapshots/r12_deep_outcomes.tsv.gz",
+  "n_rows": 420,
+  "unique_pheno_pos": 420,
+  "covers_unique_positions_queried_offline": 420,
+  "covers_seed_stage2_harmonised_rows": 780,
+  "also_covers_stage3d_positions_including_rs17278665": true,
+  "alignment_verification": {
+    "offline_max_abs_delta_beta_vs_seed_online_aligned": 0.0,
+    "offline_max_abs_delta_se_vs_seed_online_aligned": 0.0,
+    "stage3d_joint_ivw_max_abs_diff": 5.551115123125783e-17,
+    "stage3d_main_ivw_max_abs_diff": 0.0
+  },
+  "note": "Snapshot rows store FinnGen R12 beta/se/p aligned so that align_outcome_row returns the exact FinnGen R12 marginal outcome effect for every queried exposure allele pair; beta values are exact IEEE-754 round-trip decimals."
+}

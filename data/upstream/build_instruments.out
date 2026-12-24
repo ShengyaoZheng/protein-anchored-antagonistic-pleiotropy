@@ -1,0 +1,6 @@
+proteins: 2833 ok: 2833 missing: 0
+proteins with >=1 lead: 2044  with 0 lead: 789
+leads total: 2044 unique rsid: 2019
+leads per protein: [(1, 2044), (0, 789)]
+palindromic leads: 308  F<10: 0
+max leads protein: [(1, 'ZBTB16'), (1, 'ZBTB17'), (1, 'ZFYVE19'), (1, 'ZP3'), (1, 'ZPR1')]

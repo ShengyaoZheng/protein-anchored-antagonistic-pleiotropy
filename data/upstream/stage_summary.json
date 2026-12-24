@@ -1,0 +1,53 @@
+{
+ "scan_tests": 4074493,
+ "scan_qglob005": 4880,
+ "scan_nonmhc": 3172,
+ "coloc_pairs": 3163,
+ "coloc_pos": 1296,
+ "coloc_suggest": 311,
+ "coloc_no": 1556,
+ "coloc_na": 9,
+ "novelty_known": 431,
+ "novelty_novel": 864,
+ "novelty_uncertain": 1,
+ "sens100": {
+  "pass_p": 965,
+  "dir_only": 189,
+  "no_sig_in_100kb": 128,
+  "fail": 11,
+  "no_aligned_outcome_snp": 3
+ },
+ "tier_pot": {
+  "Tier1_pot": 764,
+  "Tier2": 431,
+  "Tier3": 101
+ },
+ "tier_final": {
+  "Tier1_pot_pending": 737,
+  "Tier2": 449,
+  "Tier3": 101,
+  "Tier1_cons": 9
+ },
+ "tier1_pot_proteins": 333,
+ "tier1_pot_clusters": 240,
+ "tier1_pot_total_clusters_all": 276,
+ "k500": {
+  "count": 764.0,
+  "mean": 13.1,
+  "std": 16.1,
+  "min": 1.0,
+  "25%": 1.0,
+  "50%": 7.0,
+  "75%": 19.0,
+  "max": 93.0
+ },
+ "k500_ge2": 565,
+ "k500_ge2_dirok": 564,
+ "k500_pass": 760,
+ "pstar": {
+  "p_star_qglob005_max_p_in_hits": 5.988073447445907e-05,
+  "min_p_not_q": 5.995472844970622e-05,
+  "n_tests": 4074493
+ },
+ "clusters_total": 276
+}

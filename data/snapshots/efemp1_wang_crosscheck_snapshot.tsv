@@ -1,0 +1,11 @@
+dataset	pheno_code	pheno_description	n_cases	n_controls	rsid	prot_allele	bx_prot	se_bx	bo_prot	se_out	low_conf_EUR	source_note
+R12_K11_HERING	K11_HERING	Inguinal hernia (FinnGen R12)	43066	426666	rs17278665	C	0.1776	0.008633	-0.152478	0.0110177	False	FinnGen R12 summary statistics (K11_HERING)
+R12_K11_HERING	K11_HERING	Inguinal hernia (FinnGen R12)	43066	426666	rs3791679	G	0.234	0.007831	-0.161406	0.00926658	False	FinnGen R12 summary statistics (K11_HERING)
+R13_K11_HERING	K11_HERING	Inguinal hernia (FinnGen R13)	44409	423356	rs17278665	C	0.1776	0.008633	-0.151284	0.010907	False	FinnGen R13 summary statistics (K11_HERING)
+R13_K11_HERING	K11_HERING	Inguinal hernia (FinnGen R13)	44409	423356	rs3791679	G	0.234	0.007831	-0.164779	0.00916909	False	FinnGen R13 summary statistics (K11_HERING)
+PanUKB_K40	K40	Inguinal hernia (Pan-UK Biobank EUR)	18291	402240	rs17278665	C	0.1776	0.008633	-0.1639	0.01512	False	Pan-UK Biobank EUR summary statistics (ICD-10 K40; low_confidence_EUR false for both variants)
+PanUKB_K40	K40	Inguinal hernia (Pan-UK Biobank EUR)	18291	402240	rs3791679	G	0.234	0.007831	-0.1961	0.01372	False	Pan-UK Biobank EUR summary statistics (ICD-10 K40; low_confidence_EUR false for both variants)
+R12_HERING_UNILATERAL	HERING_UNILATERAL	Unilateral inguinal hernia (FinnGen R12)	953	426666	rs17278665	C	0.1776	0.008633	-0.263386	0.0633453	False	FinnGen R12 summary statistics (HERING_UNILATERAL)
+R12_HERING_UNILATERAL	HERING_UNILATERAL	Unilateral inguinal hernia (FinnGen R12)	953	426666	rs3791679	G	0.234	0.007831	-0.288642	0.0564759	False	FinnGen R12 summary statistics (HERING_UNILATERAL)
+R12_O15_LABOUR_LONG	O15_LABOUR_LONG	Long labour (FinnGen R12)	11260	214925	rs17278665	C	0.1776	0.008633	0.030169	0.0205029	False	FinnGen R12 summary statistics (O15_LABOUR_LONG)
+R12_O15_LABOUR_LONG	O15_LABOUR_LONG	Long labour (FinnGen R12)	11260	214925	rs3791679	G	0.234	0.007831	0.0966219	0.016359	False	FinnGen R12 summary statistics (O15_LABOUR_LONG)

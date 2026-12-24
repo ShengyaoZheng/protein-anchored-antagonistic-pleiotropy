@@ -1,0 +1,501 @@
+pheno	label	term
+AB1_DERMATOPHYTOSIS	Dermatophytosis	Dermatophytosis
+AB1_EBV	Infectious mononucleosis	Infectious mononucleosis
+AB1_ERYSIPELAS	Erysipelas	Erysipelas
+AB1_GASTROENTERITIS_NOS	Diarrhoea and gastroenteritis of presumed infectious origin	Diarrhoea and gastroenteritis of presumed infectious origin
+AB1_INTESTINAL_INFECTIONS	Intestinal infectious diseases	Intestinal infectious diseases
+AB1_PARASITIC_NOS	Unspecified parasitic disease	Unspecified parasitic disease
+AB1_VIRAL_HEMOR_FEVER_NOS	Viral haemorrhagic fevers, not elsewhere classified/unspecified	Viral haemorrhagic fevers
+ABDOM_HERNIA	Hernia of abdominal wall	Hernia of abdominal wall
+AD_LO_EXMORE	Alzheimer’s disease (Late onset) (more control exclusions)	Alzheimer’s disease
+ALCODELIRIUM	Alcohol withdrawal state with delirium 	Alcohol withdrawal state with delirium
+ALCOHOLACUTE10	Acute alcohol intoxication, ICD10	Acute alcohol intoxication
+ALLERG_ASTHMA	Allergic asthma (mode)	Allergic asthma
+ALLERG_RHINITIS	Allergic rhinitis	Allergic rhinitis
+ANTIDEPRESSANTS	Depression medications	Depression medications
+APPENDACUT_NOCOMPLIC	Acute appendicitis, no complications	Acute appendicitis
+ARTHRO_SPEC	Other specific arthropathies, wide	Other specific arthropathies
+ASTHMA_ACUTE_RESPIRATORY_INFECTIONS	Asthma-related acute respiratory infections	Asthma-related acute respiratory infections
+ASTHMA_EOSINOPHIL_SUGG	Suggestive for eosinophilic asthma	Suggestive for eosinophilic asthma
+ASTHMA_INFECTIONS	Asthma-related infections	Asthma-related infections
+ASTHMA_NAS	Asthma, unspecified (mode)	Asthma
+ASTHMA_OBESITY	Obesity related asthma	Obesity related asthma
+AUD_SWEDISH	Alcohol use disorder, Swedish definition	Alcohol use disorder
+AUTOIMMUNE	Autoimmune diseases	Autoimmune diseases
+AUTOIMMUNE_HYPERTHYROIDISM	Autoimmune hyperthyroidism	Autoimmune hyperthyroidism
+AUTOIMMUNE_NONTHYROID	Autoimmune diseases excluding thyroid diseases	Autoimmune diseases excluding thyroid diseases
+BMI_IRN	Body-mass index, inverse-rank normalized	Body-mass index
+BRONCHITIS	Bronchitis	Bronchitis
+C3_BASAL_CELL_CARCINOMA_EXALLC	Basal cell carcinoma, excluding all cancers (controls excluding all cancers)	Basal cell carcinoma
+C3_BASAL_CELL_CARCINOMA_INCLAVO_EXALLC	Basal cell carcinoma, including avohilmo, excluding all cancers (controls excluding all cancers)	Basal cell carcinoma
+C3_BREAST_ERPLUS_EXALLC	Malignant neoplasm of breast, ER-positive, excluding all cancers (controls excluding all cancers)	Malignant neoplasm of breast
+C3_BRONCHUS_LUNG_EXALLC	Malignant neoplasm of bronchus and lung, excluding all cancers (controls excluding all cancers)	Malignant neoplasm of bronchus and lung
+C3_CANCER_EXALLC	Malignant neoplasm, excluding all cancers (controls excluding all cancers)	Malignant neoplasm
+C3_COLON_ADENO_EXALLC	Colon adenocarcinoma, excluding all cancers (controls excluding all cancers)	Colon adenocarcinoma
+C3_COLORECTAL_ADENO_EXALLC	Colorectal adenocarcinoma, excluding all cancers (controls excluding all cancers)	Colorectal adenocarcinoma
+C3_LUNG_NONSMALL_EXALLC	Non-small cell lung cancer, excluding all cancers (controls excluding all cancers)	Non-small cell lung cancer
+C3_MELANOMA_EXALLC	Malignant melanoma, excluding all cancers (controls excluding all cancers)	Malignant melanoma
+C3_MYELOMA_MONOCLONAL_EXALLC	Multiple myeloma, Monoclonal gammopathy of undetermined significance (MGUS), excluding all cancers (controls excluding all cancers)	Multiple myeloma
+C3_NONHODGKIN_EXALLC	Non-Hodgkin lymphoma, all, excluding all cancers (controls excluding all cancers)	Non-Hodgkin lymphoma
+C3_OTHER_SKIN_EXALLC	Other malignant neoplasms of skin (=non-melanoma skin cancer), excluding all cancers (controls excluding all cancers)	Other malignant neoplasms of skin
+C3_PROSTATE_EXALLC	Malignant neoplasm of prostate, excluding all cancers (controls excluding all cancers)	Malignant neoplasm of prostate
+C3_SKIN_EXALLC	Malignant neoplasm of skin, excluding all cancers (controls excluding all cancers)	Malignant neoplasm of skin
+C3_SQUOMOUS_CELL_CARCINOMA_SKIN_EXALLC	Squamous cell neoplasms and carcinomas of the skin, excluding all cancers (controls excluding all cancers)	Squamous cell neoplasms and carcinomas of the skin
+C3_STOMACH_ADENO_EXALLC	Adenocarcinoma and papillary adenocarcinoma of stomach, excluding all cancers (controls excluding all cancers)	Adenocarcinoma and papillary adenocarcinoma of stomach
+C3_THYROID_GLAND_EXALLC	Malignant neoplasm of thyroid gland, excluding all cancers (controls excluding all cancers)	Malignant neoplasm of thyroid gland
+C3_THYROID_PAPILLARY_ADENO_EXALLC	Papillary adenocarcinoma of thyroid gland, excluding all cancers (controls excluding all cancers)	Papillary adenocarcinoma of thyroid gland
+CARDIAC_ARRHYTM	Cardiac arrhythmias	Cardiac arrhythmias
+CD2_BENIGN_ADRENAL	Benign neoplasm: Adrenal gland	Benign neoplasm: Adrenal gland
+CD2_BENIGN_CAECUM	Benign neoplasm: Caecum	Benign neoplasm: Caecum
+CD2_BENIGN_COLON	Benign neoplasm: Colon	Benign neoplasm: Colon
+CD2_BENIGN_COLORECANI	Benign neoplasm of colon, rectum, anus and anal canal	Benign neoplasm of colon
+CD2_BENIGN_CONNSOFT_THX	Benign neoplasm: Connective and other soft tissue of thorax	Benign neoplasm: Connective and other soft tissue of thorax
+CD2_BENIGN_ENDOCRINE_OTH	Benign neoplasm of other and unspecified endocrine glands	Benign neoplasm of other and unspecified endocrine glands
+CD2_BENIGN_HEAMANGIOMA_LYMPHANGIOMA	Haemangioma and lymphangioma, any site	Haemangioma and lymphangioma
+CD2_BENIGN_HEMANGIOMA	Haemangioma, any site	Haemangioma
+CD2_BENIGN_LEIOMYOMA_UTERI	Leiomyoma of uterus	Leiomyoma of uterus
+CD2_BENIGN_LIVER	Benign neoplasm: Liver	Benign neoplasm: Liver
+CD2_BENIGN_MELANOCYTIC_SCALPNECK	Melanocytic naevi of scalp and neck	Melanocytic naevi of scalp and neck
+CD2_BENIGN_MENINGES_CEREBRAL	Benign neoplasm: Cerebral meninges	Benign neoplasm: Cerebral meninges
+CD2_BENIGN_PITUITARY_CRANIPHAR	Benign neoplasm: Pituitary gland, craniopharyngeal duct	Benign neoplasm: Pituitary gland
+CD2_BENIGN_RECTUM	Benign neoplasm: Rectum	Benign neoplasm: Rectum
+CD2_BENIGN_TRANSVERSE_COLON	Benign neoplasm: Transverse colon	Benign neoplasm: Transverse colon
+CD2_FOLLICULAR_LYMPHOMA_EXALLC	Follicular lymphoma, hilmo (controls excluding all cancers)	Follicular lymphoma
+CD2_INSITU_RECTUM_EXALLC	Carcinoma in situ of rectum (controls excluding all cancers)	Carcinoma in situ of rectum
+CD2_LEIOMYOMA_ENDOMETRIOSIS_EXALLC	Benign leiomyoma with endometriosis (controls excluding all cancers)	Benign leiomyoma with endometriosis
+CD2_LYMPHOID_LEUKAEMIA_EXALLC	Lymphoid leukaemia (controls excluding all cancers)	Lymphoid leukaemia
+CD2_PRIMARY_LYMPHOID_HEMATOPOIETIC_EXALLC	Primary_lymphoid and hematopoietic malignant neoplasms (controls excluding all cancers)	Primary_lymphoid and hematopoietic malignant neoplasms
+CHILDHOOD_ALLERGY	Childhood allergy (age < 16)	Childhood allergy
+CHIRBIL_PRIM	Primary biliary cholangitis (PBC)	Primary biliary cholangitis
+CHIRHEP_NAS	Cirrhosis of liver, NAS	Cirrhosis of liver
+CHRONLARGE	Crohn's disease of large intestine	Crohn's disease of large intestine
+CHRONNAS	Crohn's disease NAS	Crohn's disease NAS
+CHRONOTH	Other Crohn's disease	Other Crohn's disease
+CHRONSMALL	Crohn's disease of small intestine	Crohn's disease of small intestine
+CIRRHOSIS_BROAD	Cirrhosis, broad definition used in the article https://doi.org/10.1101/594523	Cirrhosis
+CMV_NOS	Other/unspecified cytomegaloviral diseases	Other/unspecified cytomegaloviral diseases
+COPD_EARLY	Early onset COPD	Early onset COPD
+COPD_INSUFFICIENCY	COPD-related respiratory insufficiency	COPD-related respiratory insufficiency
+CURRENT_SMOKER		nan
+C_STROKE	STROKE	STROKE
+D3_AGRANULOCYTOSIS	Agranulocytosis	Agranulocytosis
+D3_ANAEMIA_B12_DEF	Vitamin B12 deficiency anaemia	Vitamin B12 deficiency anaemia
+D3_ANAEMIA_IRONDEF	Iron deficiency anaemia	Iron deficiency anaemia
+D3_COAGDEF_PURPUR_HAEMORRHAGIC	Coagulation defects, purpura and other haemorrhagic conditions	Coagulation defects
+D3_IMMUNEMECHANISM	Certain disorders involving the immune mechanism	Certain disorders involving the immune mechanism
+D3_OTHERBLOOD	Other diseases of blood and blood-forming organs	Other diseases of blood and blood-forming organs
+D3_SARCOIDOSIS	Sarcoidosis	Sarcoidosis
+DM_MACULOPATHY	Diabetic maculopathy	Diabetic maculopathy
+DM_RETINOPATHY	Diabetic retinopathy	Diabetic retinopathy
+DM_RETINOPATHY_EXMORE	Diabetic retinopathy (more control exclusions)	Diabetic retinopathy
+DM_RETINOPATHY_STRICT	Diabetic retinopathy, strict definition	Diabetic retinopathy
+DRY_AMD	Dry age-related macular degeneration (includes geographic atrophy)	Dry age-related macular degeneration
+E4_ACROMEG	Acromegaly and pituitary gigantism	Acromegaly and pituitary gigantism
+E4_CONGEIOD	Congenital iodine-deficiency syndrome/hypothyroidism	Congenital iodine-deficiency syndrome/hypothyroidism
+E4_ENDOGLAND	Disorders of other endocrine glands	Disorders of other endocrine glands
+E4_ENDOMETPOSTOP	Postprocedural endocrine and metabolic disorders, not elsewhere classified	Postprocedural endocrine and metabolic disorders
+E4_FH	Familial hypercholesterolemia	Familial hypercholesterolemia
+E4_FH_IHD	Familial hypercholesterolemia, with ischemic heart disease	Familial hypercholesterolemia
+E4_GLUCOPANCREAS	Other disorders of glucose regulation and pancreatic internal secretion	Other disorders of glucose regulation and pancreatic internal secretion
+E4_GOITREMULTINOD	Nontoxic multinodular goitre	Nontoxic multinodular goitre
+E4_GRAVES_STRICT	Graves disease, strict definition	Graves disease
+E4_HYPERCHOL	Pure hypercholesterolaemia	Pure hypercholesterolaemia
+E4_HYPERLIPMIX	Mixed hyperlipidaemia	Mixed hyperlipidaemia
+E4_HYPERLIPNAS	Hyperlipidaemia, other/unspecified	Hyperlipidaemia
+E4_HYPERPARA	Hyperparathyroidism	Hyperparathyroidism
+E4_HYPERPIT	Hyperfunction of pituitary gland	Hyperfunction of pituitary gland
+E4_HYPERPRO	Hyperprolactinaemia	Hyperprolactinaemia
+E4_HYTHY_AI_STRICT	Hypothyroidism, strict autoimmune	Hypothyroidism
+E4_LIPOPROT	Disorders of lipoprotein metabolism and other lipidaemias	Disorders of lipoprotein metabolism and other lipidaemias
+E4_LIPOPROTNAS	Disorder of lipoprotein metabolism, unspecified	Disorder of lipoprotein metabolism
+E4_MALNUTRITION	Malnutrition	Malnutrition
+E4_METABOLIA	Metabolic disorders	Metabolic disorders
+E4_NONTOXIC_THYROID	Nontoxic goitre/thyroid nodule	Nontoxic goitre/thyroid nodule
+E4_OBESITY	Obesity	Obesity
+E4_OBESITYNAS	Obesity, other/unspecified	Obesity
+E4_PARATHYRO	Disorders of parathyroid gland	Disorders of parathyroid gland
+E4_PCOS	Polycystic ovarian syndrome	Polycystic ovarian syndrome
+E4_PCOS_BROAD	Polycystic ovarian syndrome, broad definition	Polycystic ovarian syndrome
+E4_PCOS_CONCORTIUM	Polycystic ovarian syndrome, consortium definition	Polycystic ovarian syndrome
+E4_PLASMAPROT	Disorders of plasma-protein metabolism, not elsewhere classified	Disorders of plasma-protein metabolism
+E4_THYROID	Disorders of the thyroid gland	Disorders of the thyroid gland
+E4_THYROIDITAUTOIM	Autoimmune thyroiditis	Autoimmune thyroiditis
+E4_THYTOXGOITDIF	Thyrotoxicosis with diffuse goitre	Thyrotoxicosis with diffuse goitre
+EVER_SMOKER		nan
+F5_ALCOHOL_DEPENDENCE	Alcohol dependence	Alcohol dependence
+F5_ALLANXIOUS	All anxiety disorders	All anxiety disorders
+F5_ALZHDEMENT	Dementia in Alzheimer disease	Dementia in Alzheimer disease
+F5_ANAPER	Anankastic personality disorder	Anankastic personality disorder
+F5_ANOREX	Anorexia (incl.atypical)	Anorexia
+F5_DEMENTIA	Dementia	Dementia
+F5_DEMENTIA_INCLAVO	Dementia, including avohilmo	Dementia
+F5_DEPRESSIO	Depression	Depression
+F5_DEPRESSION_DYSTHYMIA	Depression or dysthymia	Depression or dysthymia
+F5_DEPRESSION_RECURRENT	Recurrent or chronic depression	Recurrent or chronic depression
+F5_MANIA	Manic episode	Manic episode
+F5_MOOD	Mood [affective] disorders	Mood [affective] disorders
+F5_NEUROTICOTH	Other neurotic disorders	Other neurotic disorders
+F5_SOMATOFORM	Somatoform disorder	Somatoform disorder
+F5_SPEECH	Specific development disorders of speech and language	Specific development disorders of speech and language
+FALLS	Falls/tendency to fall	Falls/tendency to fall
+FG_CVD	Cardiovascular diseases (excluding rheumatic etc)	Cardiovascular diseases
+FG_DOAAC	Diseases of arteries, arterioles and capillaries (FINNGEN)	Diseases of arteries
+FG_OTHHEART	Other heart diseases	Other heart diseases
+G6_AD_WIDE	Alzheimer’s disease, wide definition	Alzheimer’s disease
+G6_ALZHEIMER	Alzheimer disease	Alzheimer disease
+G6_ANOXBRAINDAM	Anoxic brain damage	Anoxic brain damage
+G6_BRACHPLE	Brachial plexus disorders	Brachial plexus disorders
+G6_CARPTU	Carpal tunnel syndrome	Carpal tunnel syndrome
+G6_CNSOTH	Other disorders of central nervous system	Other disorders of central nervous system
+G6_CP	Cerebral palsy	Cerebral palsy
+G6_DEGENOTH	Other and unspecified degenerative diseases of nervous system	Other and unspecified degenerative diseases of nervous system
+G6_DRUGMYOP	Drug-induced myopathy	Drug-induced myopathy
+G6_EPIPAROX	Episodal and paroxysmal disorders	Episodal and paroxysmal disorders
+G6_FEMLAPOP	Lesion of lateral popliteal nerve	Lesion of lateral popliteal nerve
+G6_FEMLE	Lesion of femoral nerve	Lesion of femoral nerve
+G6_MIGRAINE_WITH_AURA	Migraine with aura	Migraine with aura
+G6_MS	MS-disease / Multiple Sclerosis	MS-disease / Multiple Sclerosis
+G6_NERPLEX	Nerve, nerve root and plexus disorders	Nerve
+G6_NEURODEGENERATIVE	Unspecific neurodegenerative disorder	Unspecific neurodegenerative disorder
+G6_OTHDEMYEL	Other demyelinating diseases of the central nervous system	Other demyelinating diseases of the central nervous system
+G6_OTHNEU	Other neurological diseases	Other neurological diseases
+G6_POLYOTHUNS	Other and unspecified polyneuropathies, also in other diseases	Other and unspecified polyneuropathies
+G6_ROOTPLEXOTHUNS	Other and unspecified nerve root and plexus disorders, also in other diseases	Other and unspecified nerve root and plexus disorders
+G6_SCIALE	Lesion of sciatic nerve	Lesion of sciatic nerve
+G6_SLEEPAPNO	Sleep apnoea	Sleep apnoea
+G6_SLEEPAPNO_INCLAVO	Sleep apnoea, including avohilmo	Sleep apnoea
+G6_XTRAPYR	Extrapyramidal and movement disorders	Extrapyramidal and movement disorders
+GE	Generalized epilepsy	Generalized epilepsy
+GEST_DIABETES	Gestational diabetes (for exclusion)	Gestational diabetes
+GOUT_NOS	Gout, unspecified	Gout
+GOUT_STRICT	Gout, strict definition	Gout
+H7_ALLERGICCONJUNCTIVITIS	Allergic conjunctivitis	Allergic conjunctivitis
+H7_AMD	Age-related macular degeneration (whether dry or wet)	Age-related macular degeneration
+H7_CATARACTOTHER	Other cataract	Other cataract
+H7_CATARACTSENILE	Senile cataract	Senile cataract
+H7_CHOROIDRETINA	Disorders of choroid and retina	Disorders of choroid and retina
+H7_CONJUNCTDEGDEPOT	conjunctival degenerations and deposits	conjunctival degenerations and deposits
+H7_CONJUNCTIVITIS	Conjunctivitis	Conjunctivitis
+H7_EYELIDINFLAMMATION	Other inflammation of eyelid	Other inflammation of eyelid
+H7_EYELIDINOTH	Disorders of eyelid in diseases classified elsewhere	Disorders of eyelid in diseases classified elsewhere
+H7_GLAUCOMA	Glaucoma	Glaucoma
+H7_GLAUCOMA_POAG	Primary open-angle glaucoma, strict	Primary open-angle glaucoma
+H7_GLAUCSUSP	Glaucoma suspect	Glaucoma suspect
+H7_IRIDOCYCLITIS	Iridocyclitis	Iridocyclitis
+H7_IRISCILIARYNAS	Other specified and unspecified disorders of iris and ciliary body	Other specified and unspecified disorders of iris and ciliary body
+H7_LENSDISLOCATIO	Dislocation of lens	Dislocation of lens
+H7_LIDLACRIMALORBIT	Disorders of eyelid, lacrimal system and orbit	Disorders of eyelid
+H7_MACULADEGEN	Degeneration of macula and posterior pole	Degeneration of macula and posterior pole
+H7_PERIPHRETINADEGEN	Peripheral retinal degeneration	Peripheral retinal degeneration
+H7_RETINAHAEMORR	Retinal haemorrhage	Retinal haemorrhage
+H7_RETINALDISOTH	Other retinal disorders	Other retinal disorders
+H7_RETINASEPAR	Separation of retinal layers (serosa)	Separation of retinal layers
+H7_STENOLACRI	Stenosis and insufficiency of lacrimal passages	Stenosis and insufficiency of lacrimal passages
+H7_STRABOTH	Other strabismus	Other strabismus
+H8_EUSTSALP	Eustachian salpingitis and obstruction	Eustachian salpingitis and obstruction
+H8_EXT_INFNAS	Other infective otitis externa	Other infective otitis externa
+H8_HL_PRESBY	Presbycusis	Presbycusis
+H8_HL_SEN_NAS	Sensorineural hearing loss	Sensorineural hearing loss
+H8_MED_SUPP	Suppurative and unspecified otitis media	Suppurative and unspecified otitis media
+H8_MIDDLEADDH	Adhesive middle ear disease	Adhesive middle ear disease
+H8_MIDDLEMASTOID	Diseases of middle ear and mastoid	Diseases of middle ear and mastoid
+H8_MYRINGACU	Acute myringitis	Acute myringitis
+H8_OTALGIA	Otalgia	Otalgia
+H8_OTHEREAR	Other disorders of ear	Other disorders of ear
+H8_OTOSCLE	Otosclerosis	Otosclerosis
+H8_PERCHRONDR	Perichondritis of external ear	Perichondritis of external ear
+H8_VERTIGO	Disorders of vestibular function (Vertigo)	Disorders of vestibular function
+HEIGHT_IRN	Height, inverse-rank normalized	Height
+HERING_BILATERAL	Inguinal hernia, bilateral	Inguinal hernia
+HERING_UNILATERAL	Inguinal hernia, unilateral	Inguinal hernia
+HYPOTHY_REIMB	Hypothyroidism, drug reimbursement	Hypothyroidism
+I9_ABAORTANEUR	Abdominal aortic aneurysm (AAA)	Abdominal aortic aneurysm
+I9_AF	Atrial fibrillation and flutter	Atrial fibrillation and flutter
+I9_AF_REIMB	Atrial fibrillation and flutter with reimbursement	Atrial fibrillation and flutter with reimbursement
+I9_ANGINA	Angina pectoris	Angina pectoris
+I9_ANGIO	Coronary angioplasty	Coronary angioplasty
+I9_AORTANEUR	Aortic aneurysm	Aortic aneurysm
+I9_ATHSCLE	Atherosclerosis, excluding cerebral and coronary sclerosis	Atherosclerosis
+I9_CABG	Coronary artery bypass grafting	Coronary artery bypass grafting
+I9_CARDARR	Cardiac arrest	Cardiac arrest
+I9_CARDMYOOTH	Cardiomyopathy, other and unspecified	Cardiomyopathy
+I9_CAVS_OPERATED	Calcific aortic valvular stenosis, operated	Calcific aortic valvular stenosis
+I9_CHD	Major coronary heart disease event	Major coronary heart disease event
+I9_CORATHER	Coronary atherosclerosis	Coronary atherosclerosis
+I9_CVD_HARD	Hard cardiovascular diseases	Hard cardiovascular diseases
+I9_DISVEINLYMPH	Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified	Diseases of veins
+I9_HEARTFAIL	Heart failure, strict	Heart failure
+I9_HEARTFAIL_AND_CHD	Heart failure and coronary heart disease	Heart failure and coronary heart disease
+I9_HYPTENS	Hypertension	Hypertension
+I9_HYPTENSEC	Secondary hypertension	Secondary hypertension
+I9_HYPTENSESS	Hypertension, essential	Hypertension
+I9_HYPTENSHD	Hypertensive Heart Disease	Hypertensive Heart Disease
+I9_ICH	Intracerebral haemorrhage	Intracerebral haemorrhage
+I9_IHD	Ischaemic heart disease, wide definition	Ischaemic heart disease
+I9_MI_STRICT	Myocardial infarction, strict	Myocardial infarction
+I9_NONISCHCARDMYOP	Non-ischemic cardiomyopathy	Non-ischemic cardiomyopathy
+I9_OTHARR	Other arrhythmias	Other arrhythmias
+I9_OTHOTH	Other other unspecified disorders of the circulatory system	Other other unspecified disorders of the circulatory system
+I9_PHLETHROM	Phlebitis and thrombophlebitis (not including DVT)	Phlebitis and thrombophlebitis
+I9_POSTAMI	Status post-ami	Status post-ami
+I9_PULMEMB	Pulmonary embolism	Pulmonary embolism
+I9_REVASC	Coronary revascularization (ANGIO or CABG)	Coronary revascularization
+I9_SEQULAE	Sequelae of cerebrovascular disease	Sequelae of cerebrovascular disease
+I9_STR	Stroke, excluding SAH	Stroke
+I9_THAORTANEUR	Thoracic aortic aneurysm	Thoracic aortic aneurysm
+I9_THROMBOTH	Other embolism and thrombosis	Other embolism and thrombosis
+I9_TIA	Transient ischemic attack	Transient ischemic attack
+I9_UAP	Unstable angina pectoris	Unstable angina pectoris
+I9_VARICVE	Varicose veins	Varicose veins
+I9_VARICVEOES	Oesophageal varices	Oesophageal varices
+I9_VEINSOTH	Other disorders of veins	Other disorders of veins
+I9_VHD	Valvular heart disease excluding rheumatic fever	Valvular heart disease excluding rheumatic fever
+I9_VTE	Venous thromboembolism	Venous thromboembolism
+ILD_ENDPOINTS	Interstitial lung disease endpoints	Interstitial lung disease endpoints
+IPF	Idiopathic pulmonary fibrosis	Idiopathic pulmonary fibrosis
+J10_ABSCLUNGPNEUMO	Abscess of lung	Abscess of lung
+J10_ACUTELOWERNAS	Unspecified acute lower respiratory infection	Unspecified acute lower respiratory infection
+J10_ACUTEUPPERINFEC	Acute upper respiratory infections of multiple and unspecified sites	Acute upper respiratory infections of multiple and unspecified sites
+J10_ASTHMACOPDKELA	Asthma/COPD (KELA code 203)	Asthma/COPD
+J10_ASTHMA_EXMORE	Asthma (more control exclusions)	Asthma
+J10_ASTHMA_MAIN_EXMORE	Asthma (only as main-diagnosis) (more control exclusions)	Asthma
+J10_BRONCH	Bronchitis, not specified as acute or chronic	Bronchitis
+J10_BRONCHNAS	Unspecified chronic bronchitis	Unspecified chronic bronchitis
+J10_CHRONSINUSITIS	Chronic sinusitis	Chronic sinusitis
+J10_CHRONTONSADEN	Chronic diseases of tonsils and adenoids	Chronic diseases of tonsils and adenoids
+J10_COPD	COPD	COPD
+J10_EPIGLOTTITIS	Acute epiglottitis	Acute epiglottitis
+J10_INFLUPNEU	Influenza and pneumonia	Influenza and pneumonia
+J10_LOWCHRON	Chronic lower respiratory diseases	Chronic lower respiratory diseases
+J10_NASALPOLYP	Nasal polyp	Nasal polyp
+J10_PERITONSABSC	Peritonsillar abscess	Peritonsillar abscess
+J10_PNEUMONIA	All pneumoniae	All pneumoniae
+J10_PNEUMOPNEUMO	Pneumonia due to Streptococcus pneumoniae	Pneumonia due to Streptococcus pneumoniae
+J10_SEPTDEV	Deviated nasal septum	Deviated nasal septum
+J10_SINUSITIS	Acute sinusitis	Acute sinusitis
+J10_TONSILLECTOMY	Tonsillectomy and adenotomy	Tonsillectomy and adenotomy
+J10_TONSILLITIS	Other and unspecified tonsillitis	Other and unspecified tonsillitis
+J10_UPPERDIS	Other diseases of upper respiratory tract	Other diseases of upper respiratory tract
+J10_UPPERINFEC	Acute upper respiratory infections	Acute upper respiratory infections
+J10_VOCALLARYNX	Diseases of vocal cords and larynx+other diseases of upper respiratory tract, no elsewhere classified	Diseases of vocal cords and larynx+other diseases of upper respiratory tract
+JUVEN_ARTHR	Juvenile arthritis (FINNGEN)	Juvenile arthritis
+K11_ABSCANAL	Abscess of anal and rectal regions	Abscess of anal and rectal regions
+K11_APPENDACUT	Acute appendicitis	Acute appendicitis
+K11_CD_STRICT2	Crohn disease (strict definition, require KELA, min 2 HDR)	Crohn disease
+K11_CHOLECYSTECTOMY	Cholecystectomy	Cholecystectomy
+K11_CHOLELITH	Cholelithiasis	Cholelithiasis
+K11_CHRONGASTR	Chronic gastritis	Chronic gastritis
+K11_CHRONPANC	Chronic pancreatitis	Chronic pancreatitis
+K11_COELIAC	Coeliac disease	Coeliac disease
+K11_DISLIVOTH	Other diseases of liver	Other diseases of liver
+K11_DISTAL_BITE	Distal bite	Distal bite
+K11_DIVERTIC	Diverticular disease of intestine	Diverticular disease of intestine
+K11_ENERCOLNONINF	Noninfective enteritis and colitis	Noninfective enteritis and colitis
+K11_EROSION_INCLAVO	Erosion of teeth, including avohilmo	Erosion of teeth
+K11_FEMHER	Femoral hernia	Femoral hernia
+K11_FIBROCHIRLIV	Fibrosis and cirrhosis of liver	Fibrosis and cirrhosis of liver
+K11_FISTULA	Colonic or urogenital fistula	Colonic or urogenital fistula
+K11_HAEMORR	Haemorrhoids and perianal venous thrombosis	Haemorrhoids and perianal venous thrombosis
+K11_HERING	Inguinal hernia	Inguinal hernia
+K11_HERNIA	Hernia	Hernia
+K11_IBD_STRICT	Inflammatory bowel disease, strict (require KELA)	Inflammatory bowel disease
+K11_IBS	Irritable bowel syndrome	Irritable bowel syndrome
+K11_ILEUS	Paralytic ileus and intestinal obstruction	Paralytic ileus and intestinal obstruction
+K11_INTESTOTH	Other diseases of intestines	Other diseases of intestines
+K11_INTUSS	Intussusception	Intussusception
+K11_LICHEN_PLANUS_WIDE	Lichen ruber planus, wide definition including periferal and oral lichen planus	Lichen ruber planus
+K11_LIVER	Diseases of liver	Diseases of liver
+K11_MALABSORB	Intestinal malabsorption	Intestinal malabsorption
+K11_MISS_TEETH_ACCID_EXTR_PAROD	Missing teeth due to accident, extraction or parodontitis	Missing teeth due to accident
+K11_MN_RETRGN	Mandibular retrognathia	Mandibular retrognathia
+K11_ORAL	Diseases of oral cavity, salivary glands and jaws	Diseases of oral cavity
+K11_ORAL_LEUCOPLAC_RELAT_INCLAVO	Oral leukoplakia and related diseases, including avohilmo	Oral leukoplakia and related diseases
+K11_OTHDIG	Diseases of the digestive system	Diseases of the digestive system
+K11_OTHDISDIG	Other diseases of the digestive system	Other diseases of the digestive system
+K11_OTHENTERCOL	Other noninfective gastroenteritis and colitis	Other noninfective gastroenteritis and colitis
+K11_REIMB_202	Reimbursement for rheumatic diseases	rheumatic diseases
+K11_SALIVARY	Diseases of salivary glands	Diseases of salivary glands
+K11_UC_STRICT2	Ulcerative colitis (strict definition, require KELA, min 2 HDR)	Ulcerative colitis
+K11_UMBHER	Umbilical hernia	Umbilical hernia
+K11_VENTHER	Ventral hernia	Ventral hernia
+KELA_DIAB_INSUL_EXMORE	Diabetes, insulin treatment (Kela reimbursement) (more control exclusions)	Diabetes
+KRA_PSY_ALCOH_EXMORE	Alcohol abuse, main dg (more control exclusions)	Alcohol abuse
+KRA_PSY_ANXIETY_EXMORE	Anxiety disorders (more control exclusions)	Anxiety disorders
+KRA_PSY_AUTISM_EXMORE	Autism spe (more control exclusions)	Autism spe
+KRA_PSY_CODUCTEMOT_EXMORE	Mixed disorders of conduct and emotions (more control exclusions)	Mixed disorders of conduct and emotions
+KRA_PSY_DEMENTIA_EXMORE	Any dementia (more control exclusions)	Any dementia
+KRA_PSY_PERSON_EXMORE	Personality disorders (more control exclusions)	Personality disorders
+KRA_PSY_SPEELING_EXMORE	Speech and linguistic disorders (more control exclusions)	Speech and linguistic disorders
+KRA_PSY_SUBSTANCE_EXMORE	Substance abuse (more control exclusions)	Substance abuse
+L12_ABSCESS_CUT	Cutaneous abscess, furuncle and carbuncle	Cutaneous abscess
+L12_ACTINKERA	Actinic keratosis	Actinic keratosis
+L12_ATOPIC	Atopic dermatitis	Atopic dermatitis
+L12_ATROPHICSKIN	Atrophic disorders of skin	Atrophic disorders of skin
+L12_CHRONICULCEROFSKIN	Chronic ulcer of skin, not elsewhere classified	Chronic ulcer of skin
+L12_DERMATITISECZEMA	Dermatitis and eczema	Dermatitis and eczema
+L12_DERMATITISNAS	Dermatitis	Dermatitis
+L12_FOODDERMAT	Dermatitis due to ingested food	Dermatitis due to ingested food
+L12_IMPETIGO	Impetigo	Impetigo
+L12_INFECT_DERM	Infective dermatitis	Infective dermatitis
+L12_LIVEDOIDVASC	Livedoid vasculitis	Livedoid vasculitis
+L12_OTHERSKINSUBCUTIS	Other disorders of skin and subcutaneous tissue	Other disorders of skin and subcutaneous tissue
+L12_OTHPIGMENTATION	Other disorders of pigmentation	Other disorders of pigmentation
+L12_PAPULOSQUAMOUS	Papulosquamous disorders	Papulosquamous disorders
+L12_PSORIASIS	Psoriasis	Psoriasis
+L12_PSORI_VULG	Psoriasis vulgaris	Psoriasis vulgaris
+L12_SEBORRKERAT	Seborrhoeic keratosis	Seborrhoeic keratosis
+L12_URTICA_NAS	Other and unspecified urticaria	Other and unspecified urticaria
+M13_ANKYLOSPON_STRICT	Ankylosing spondylitis, strict definition	Ankylosing spondylitis
+M13_ARTHROPATHIES	Arthropathies	Arthropathies
+M13_ARTHROSIS	Arthrosis	Arthrosis
+M13_ARTHROSIS_INCLAVO	Artrosis, including avohilmo	Artrosis
+M13_ARTHROSIS_KNEE	Gonarthrosis	Gonarthrosis
+M13_ARTHROSIS_KNEE_PRIM_KNEESURG	Gonarthrosis, primary, with knee surgery	Gonarthrosis
+M13_ARTHROSIS_OTH	Other arthrosis	Other arthrosis
+M13_ARTHTROSIS_COX	Coxarthrosis	Coxarthrosis
+M13_ARTHTROSIS_COX_PRIM_HIPSURG	Coxarthrosis, primary, with hip surgery	Coxarthrosis
+M13_ARTHTROSIS_COX_PRIM_ICD10	Coxarthrosis, primary	Coxarthrosis
+M13_CERVICDISC	Cervical disc disorders	Cervical disc disorders
+M13_CERVICOCRANSDR	Cervicocranial syndrome	Cervicocranial syndrome
+M13_DORSALGIA	Dorsalgia	Dorsalgia
+M13_DORSALGIANAS	Other/unspecified dorsalgia	Other/unspecified dorsalgia
+M13_DORSOPATHY	Dorsopathies	Dorsopathies
+M13_DORSOPATHYOTH	Other dorsopathies, not elsewhere classified	Other dorsopathies
+M13_DUPUTRYEN	Palmar fascial fibromatosis [Dupuytren]	Palmar fascial fibromatosis [Dupuytren]
+M13_EARLY_LUMBAR_PROLAPSE	Early lumbar disc prolapse, operated	Early lumbar disc prolapse
+M13_FIBROBLASTIC	Fibroblastic disorders	Fibroblastic disorders
+M13_GOUT	Gout	Gout
+M13_HALLUXVALGUS	Hallux valgus (acquired)	Hallux valgus
+M13_HAMMERTOE	Other hammer toe(s) (acquired)	Other hammer toe
+M13_IMPINGEMENT	Impingement syndrome of shoulder	Impingement syndrome of shoulder
+M13_INFBURSA	Infective bursitis	Infective bursitis
+M13_INTERVERTEB	Other intervertebral disc disorders	Other intervertebral disc disorders
+M13_JUVERHEU	Juvenile rheumatoid arthirtis	Juvenile rheumatoid arthirtis
+M13_LATERALEPICOND	Lateral epicondylitis	Lateral epicondylitis
+M13_LIMBLENGTH	Unequal limb length (acquired)	Unequal limb length
+M13_LUMBAR_PROLAPSE	Lumbar disc prolapse	Lumbar disc prolapse
+M13_MENISCUSDERANGEMENTS	Meniscus derangement	Meniscus derangement
+M13_OSTEOCHONDRO	Osteopathies and chondropathies	Osteopathies and chondropathies
+M13_OSTEOPOROSIS	Osteoporosis	Osteoporosis
+M13_OTHERJOINT	Other joint disorders	Other joint disorders
+M13_PLANTARFASC	Plantar fascial fibromatosis	Plantar fascial fibromatosis
+M13_POLYARTHROPATHIES	Polyarthropathies	Polyarthropathies
+M13_PREPATELLARBURSITIS	Prepatellar bursitis	Prepatellar bursitis
+M13_PSORIARTH	Psoriatic arthropathies	Psoriatic arthropathies
+M13_RHEUMA	Rheumatoid arthritis	Rheumatoid arthritis
+M13_ROTATORCUFF	Rotator cuff syndrome	Rotator cuff syndrome
+M13_SCIATICA	Sciatica+with lumbago	Sciatica+with lumbago
+M13_SHOULDER	Shoulder lesions	Shoulder lesions
+M13_SJOGREN	Sicca syndrome [Sjögren]	Sicca syndrome [Sjögren]
+M13_SOFTTISSUE	Soft tissue disorders	Soft tissue disorders
+M13_SOFTTISSUEOTH	Other soft tissue disorders, not elsewhere classified	Other soft tissue disorders
+M13_SPINSTENOSIS	Spinal stenosis	Spinal stenosis
+M13_SPONDYLOPATHY	Spondylopathies	Spondylopathies
+M13_SPONDYLOSIS	Spondylosis	Spondylosis
+M13_SYSTCONNECT	Systemic connective tissue disorders	Systemic connective tissue disorders
+M13_TORTICOLLIS	Torticollis	Torticollis
+M13_TROCHANTERICBURSITIS	Trochanteric bursitis	Trochanteric bursitis
+M13_VARUS	Varus deformity, not elsewhere classified	Varus deformity
+MACULAR_HOLE	Macular hole	Macular hole
+MIGRAINE_TRIPTAN	Migraine, single triptan purchase ok & required. ICD-code if available is included	Migraine
+MUCOPROCT	Mucosal proctocolitis	Mucosal proctocolitis
+MYELOPROF_NONCML	Myeloproliferative diseases (CML excluded)	Myeloproliferative diseases
+N14_ABNORMALBLEED	Other abnormal uterine and vaginal bleeding	Other abnormal uterine and vaginal bleeding
+N14_AMENORRHEAPRIM	Amenorrhoea	Amenorrhoea
+N14_CALCUKIDUR	Calculus of kidney and ureter	Calculus of kidney and ureter
+N14_CHRONKIDNEYDIS	Chronic kidney disease	Chronic kidney disease
+N14_CYSTITIS	Cystitis	Cystitis
+N14_ENDOMETRIOSIS	Endometriosis	Endometriosis
+N14_ENDOMETRIOSIS_ASRM_STAGE3_4	Endometriosis ASRM stages 3,4	Endometriosis ASRM stages 3
+N14_ENDOMETRIOSIS_DEEP	Deep endometriosis	Deep endometriosis
+N14_ENDOMETRIOSIS_NOS	Unspecified/other endometriosis	Unspecified/other endometriosis
+N14_ENDOMETRIOSIS_OVARY	Endometriosis of ovary	Endometriosis of ovary
+N14_ENDOMETRIOSIS_PELVICPERITONEUM	Endometriosis of pelvic peritoneum	Endometriosis of pelvic peritoneum
+N14_ENDOMETRIOSIS_RECTPVAGSEPT_VAGINA	Endometriosis of rectovaginal septum and vagina	Endometriosis of rectovaginal septum and vagina
+N14_ENDOMETRIOSIS_UTERUS	Adenomyosis (Endometriosis of uterus)	Adenomyosis
+N14_FEMALEGENINF	Inflammatory diseases of female pelvic organs	Inflammatory diseases of female pelvic organs
+N14_FEMALEGENNONINF	Noninflammatory disorders of female genital tract	Noninflammatory disorders of female genital tract
+N14_FEMALE_GENITAL_LSIL	LSIL lesion of the cervix uteri, vagina or vulva	LSIL lesion of the cervix uteri
+N14_FEMGENPROL	Female genital prolapse	Female genital prolapse
+N14_GLOMEINOTH	Glomerular disorders in diseases classified elsewhere	Glomerular disorders in diseases classified elsewhere
+N14_HYPERTROPHYBREAST	Hypertrophy of breast	Hypertrophy of breast
+N14_HYPERTROPHYBREAST_BOTH	Hypertrophy of breast in women and men	Hypertrophy of breast in women and men
+N14_INFLUTH	Inflammatory disease of uterus	Inflammatory disease of uterus
+N14_MALEGEN	Diseases of male genital organs	Diseases of male genital organs
+N14_MALEINFERT	Male infertility	Male infertility
+N14_MENORRHAGIA	Menorrhagia	Menorrhagia
+N14_MENSIRREG	Irregular menses	Irregular menses
+N14_MESNRUIRREG	Excessive, frequent and irregular menstruation	Excessive
+N14_NEPHROTICSYND	Nephrotic syndrome	Nephrotic syndrome
+N14_OTHFEMPELINF	Other female pelvic inflammatory diseases	Other female pelvic inflammatory diseases
+N14_OTHNONINFUTER	Other noninflammatory disorders of uterus, except cervix	Other noninflammatory disorders of uterus
+N14_OVARYCYST	Ovarian cyst	Ovarian cyst
+N14_PHIMOSIS	Redundant prepuce, phimosis and paraphimosis	Redundant prepuce
+N14_POLYPFEMGEN	Polyp of the female genital tract	Polyp of the female genital tract
+N14_PROSTHYPERPLA	Hyperplasia of prostate	Hyperplasia of prostate
+N14_URINOTH	Other diseases of urinary system	Other diseases of urinary system
+NAFLD	Nonalcoholic fatty liver disease	Nonalcoholic fatty liver disease
+NEURODEGOTH	Other degenerative diseases of the nervous system	Other degenerative diseases of the nervous system
+O15_ABORT_MEDICAL	Medical abortion	Medical abortion
+O15_BIRTH_BREAT_INFECT	Infections of breast associated with childbirth	Infections of breast associated with childbirth
+O15_DELIV_FORCEP_VAC	Single delivery by forceps and vacuum extractor	Single delivery by forceps and vacuum extractor
+O15_EXIST_HYPERT_COMPLIC	Pre-existing hypertension complicating pregnancy, childbirth and the puerperium	Pre-existing hypertension complicating pregnancy
+O15_GESTAT_HYPERT	Gestational [pregnancy-induced] hypertension	Gestational [pregnancy-induced] hypertension
+O15_HYPTENSPREG	Pregnancy hypertension	Pregnancy hypertension
+O15_LABOUR_FETAL_STRESS	Labour and delivery complicated by fetal stress [distress]	Labour and delivery complicated by fetal stress [distress]
+O15_LABOUR_LONG	Long labour	Long labour
+O15_MATERN_CARE_FETAL_ABNORM	Maternal care for known or suspected fetal abnormality and damage	Maternal care for known or suspected fetal abnormality and damage
+O15_MULTIP_GEST	Multiple gestation	Multiple gestation
+O15_PREECLAMPS	Pre-eclampsia	Pre-eclampsia
+O15_PREEC_OR_FETGRO	Pre-eclampsia or poor fetal growth	Pre-eclampsia or poor fetal growth
+O15_PREG_OTHER_MAT_DISORD	Other maternal disorders predominantly related to pregnancy	Other maternal disorders predominantly related to pregnancy
+O15_PRETERM	Preterm labour and delivery	Preterm labour and delivery
+O15_PRE_OR_ECLAMPSIA	Pre-eclampsia or eclampsia	Pre-eclampsia or eclampsia
+O15_TWIN_GEST	Twin gestation	Twin gestation
+OTHER_SYSTCON_FG	Other systemic involvement of connective tissue (FG)	Other systemic involvement of connective tissue
+P16_NEONTAL_JAUND_OTH_UNSP_CAUSES	Neonatal jaundice from other and unspecified causes	Neonatal jaundice from other and unspecified causes
+PAIN	Pain (limb, back, neck, head abdominally)	Pain
+POLLENALLERG	Pollen allergy	Pollen allergy
+POLYCYTVERA	Polycythaemia vera	Polycythaemia vera
+PRIM_COXARTHROSIS	Primary coxarthrosis, bilateral	Primary coxarthrosis
+PRIM_KNEEARTHROSIS	Primary gonarthrosis, bilateral	Primary gonarthrosis
+PULM_INFECTIONS	COPD/asthma/ILD related infections	COPD/asthma/ILD related infections
+Q17_CONGEN_MALFO_EYELID_LACRIMAL_APPARA_ORBIT	Congenital malformations of eyelid, lacrimal apparatus and orbit	Congenital malformations of eyelid
+Q17_CONGEN_MALFO_URINARY_SYSTEM	Congenital malformations of the urinary system	Congenital malformations of the urinary system
+Q17_CYSTIC_KIDNEY_DISEA	Cystic kidney disease	Cystic kidney disease
+Q17_RVOTO	Right ventricular outflow tract obstruction	Right ventricular outflow tract obstruction
+R18_RETEN_URINE	Retention of urine	Retention of urine
+RHEUMA_NOS	Other/unspecified rheumatoid arthritis	Other/unspecified rheumatoid arthritis
+RHEUMA_OTHER_WIDE	Other (seronegative) rheumatoid arthritis, wide	Other  rheumatoid arthritis
+RHEUMA_SERONEG	Seronegative rheumatoid arthritis	Seronegative rheumatoid arthritis
+RHEUMA_SEROPOS_STRICT	Seropositive rheumatoid arthritis, strict definition	Seropositive rheumatoid arthritis
+RHEUMA_SEROPOS_WIDE	Seropositive rheumatoid arthritis, wide	Seropositive rheumatoid arthritis
+RHEU_ARTHRITIS_OTH	Other arthritis (FG)	Other arthritis
+RX_ANTIHYP	Antihypertensive medication - note that there are other indications	Antihypertensive medication - note that there are other indications
+RX_CODEINE_TRAMADOL	Codeine or tramadol medication	Codeine or tramadol medication
+RX_CROHN_1STLINE	First line medication for Crohn's disease	First line medication for Crohn's disease
+RX_CROHN_2NDLINE	Second line medication for Crohn's disease	Second line medication for Crohn's disease
+RX_RHEUMA_BIOLOGICAL	Biological medication for rheuma	Biological medication for rheuma
+RX_STATIN	Statin medication	Statin medication
+SLEEP	Sleep disorders (combined)	Sleep disorders
+SLE_FG	SLE (Finngen)	SLE
+SPONDYLOPATHY_FG	Spondylopathies (FG)	Spondylopathies
+ST19_FRACT_FEMUR	Fracture of femur	Fracture of femur
+ST19_FRACT_FOREA	Fracture of forearm	Fracture of forearm
+ST19_FRACT_LUMBAR_SPINE_PELVIS	Fracture of lumbar spine and pelvis	Fracture of lumbar spine and pelvis
+T1D	Type 1 diabetes, definitions combined	Type 1 diabetes
+T1D_EARLY	Type1 diabetes, definitions combined, early onset	Type1 diabetes
+T2D	Type 2 diabetes, definitions combined	Type 2 diabetes
+T2D_WIDE	Type 2 diabetes, wide definition	Type 2 diabetes
+TEMPOROMANDIB	Temporomandibular joint disorders	Temporomandibular joint disorders
+THROMBOCYTAEMIA	Essential (haemorrhagic) thrombocythaemia	Essential  thrombocythaemia
+THYROTOXICOSIS	Thyrotoxicosis	Thyrotoxicosis
+ULCERENTER	Ulcerative enterocolitis	Ulcerative enterocolitis
+ULCERILEO	Ulcerative ileocolitis	Ulcerative ileocolitis
+ULCERNAS	Ulcerative colitis, NAS	Ulcerative colitis
+ULCEROTH	Other ulcerative colitis	Other ulcerative colitis
+ULCERPROCT	Ulcerative proctitis	Ulcerative proctitis
+ULCERRECT	Ulcerative rectosigmoiditis	Ulcerative rectosigmoiditis
+VIT_DEF	Vitamin deficiency, wide	Vitamin deficiency
+WEIGHT_IRN	Weight, inverse-rank normalized	Weight
+WET_AMD	Wet age-related macular degeneration	Wet age-related macular degeneration

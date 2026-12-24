@@ -1,0 +1,129 @@
+{
+  "T2D": [
+    "T2D",
+    "A10"
+  ],
+  "T2D_WIDE": [
+    "T2D",
+    "A10"
+  ],
+  "KELA_DIAB_INSUL_EXMORE": [
+    "T2D",
+    "A10"
+  ],
+  "T1D": [
+    "T1D"
+  ],
+  "HEIGHT_IRN": [
+    "Hei"
+  ],
+  "BMI_IRN": [
+    "BMI"
+  ],
+  "I9_HYPTENS": [
+    "Hype",
+    "SBP",
+    "DBP",
+    "MAP"
+  ],
+  "I9_HYPTENSESS": [
+    "Hype",
+    "SBP",
+    "DBP",
+    "MAP"
+  ],
+  "SBP": [
+    "SBP"
+  ],
+  "DBP": [
+    "DBP"
+  ],
+  "RX_STATIN": [
+    "C10AA"
+  ],
+  "RX_ANTIHYP": [
+    "C07",
+    "C08",
+    "C09"
+  ],
+  "I9_CHD": [
+    "MI",
+    "CVD"
+  ],
+  "I9_IHD": [
+    "MI",
+    "CVD"
+  ],
+  "I9_CORATHER": [
+    "MI",
+    "CVD"
+  ],
+  "I9_ATHSCLE": [
+    "MI",
+    "CVD"
+  ],
+  "I9_CVD_HARD": [
+    "MI",
+    "CVD"
+  ],
+  "I9_MI_STRICT": [
+    "MI"
+  ],
+  "I9_ANGINA": [
+    "Ang"
+  ],
+  "I9_UAP": [
+    "UAP"
+  ],
+  "I9_AF": [
+    "AF"
+  ],
+  "I9_AF_REIMB": [
+    "AF"
+  ],
+  "C_STROKE": [
+    "IS"
+  ],
+  "I9_VTE": [
+    "PE"
+  ],
+  "E4_LIPOPROT": [
+    "HDLC",
+    "LDLC",
+    "TC",
+    "TG",
+    "ApA",
+    "Cho"
+  ],
+  "E4_HYPERCHOL": [
+    "HDLC",
+    "LDLC",
+    "TC",
+    "TG",
+    "ApA",
+    "Cho"
+  ],
+  "E4_HYPERLIPNAS": [
+    "HDLC",
+    "LDLC",
+    "TC",
+    "TG",
+    "ApA",
+    "Cho"
+  ],
+  "K11_IBD_STRICT": [
+    "UC",
+    "CD"
+  ],
+  "RX_CROHN_1STLINE": [
+    "UC",
+    "CD"
+  ],
+  "J10_ASTHMACOPDKELA": [
+    "As",
+    "COPD"
+  ],
+  "E4_HYTHY_AI_STRICT": [
+    "Hypo"
+  ]
+}

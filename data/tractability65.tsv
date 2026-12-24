@@ -1,0 +1,66 @@
+oid	symbol	ensembl_id	matched_symbol	biotype	n_drugs	max_stage	n_tract_true	tract_detail	strong_tractability	strong_modality
+OID30106	CPTP	ENSG00000224051	CPTP	protein_coding	0		4	SM:Structure with Ligand; AB:UniProt loc high conf; AB:GO CC med conf; PR:Database Ubiquitination	0	
+OID20783	TNFRSF14	ENSG00000157873	TNFRSF14	protein_coding	0		5	SM:Structure with Ligand; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; AB:Human Protein Atlas loc	0	
+OID31068	LDLRAP1	ENSG00000157978	LDLRAP1	protein_coding	0		2	AB:GO CC high conf; PR:Database Ubiquitination	0	
+OID20407	ANGPTL3	ENSG00000132855	ANGPTL3	protein_coding	3	APPROVAL,PHASE_2,UNKNOWN	5	AB:Approved Drug; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; PR:Half-life Data	1	SM/AB
+OID21125	EFNA1	ENSG00000169242	EFNA1	protein_coding	0		5	AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; PR:Database Ubiquitination; PR:Small Molecule Binder	0	
+OID20431	IL10	ENSG00000136634	IL10	protein_coding	1	PHASE_1_2	5	SM:Med-Quality Pocket; AB:Advanced Clinical; AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM	1	SM/AB
+OID20500	PARP1	ENSG00000143799	PARP1	protein_coding	13	APPROVAL,PHASE_2,PHASE_3,PHASE_4	10	SM:Approved Drug; SM:Structure with Ligand; SM:High-Quality Ligand; SM:High-Quality Pocket; SM:Druggable Family; PR:Literature; PR:UniProt Ubiquitination; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder	1	SM/AB
+OID30240	CEP170	ENSG00000143702	CEP170	protein_coding	0		2	PR:Database Ubiquitination; PR:Half-life Data	0	
+OID31423	SDCCAG8	ENSG00000054282	SDCCAG8	protein_coding	0		2	PR:Database Ubiquitination; PR:Half-life Data	0	
+OID30524	ACP1	ENSG00000143727	ACP1	protein_coding	0		7	SM:Structure with Ligand; SM:High-Quality Ligand; SM:Druggable Family; AB:GO CC med conf; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder	1	SM/AB
+OID20414	EFEMP1	ENSG00000115380	EFEMP1	protein_coding	0		4	AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; PR:Database Ubiquitination	0	
+OID30423	SPRED2	ENSG00000198369	SPRED2	protein_coding	0		6	SM:Structure with Ligand; AB:UniProt loc high conf; AB:UniProt loc med conf; AB:GO CC med conf; PR:UniProt Ubiquitination; PR:Database Ubiquitination	0	
+OID21116	IL1R1	ENSG00000115594	IL1R1	protein_coding	3	PHASE_2,PHASE_4	9	SM:High-Quality Ligand; AB:Advanced Clinical; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; AB:Human Protein Atlas loc; PR:Database Ubiquitination; PR:Small Molecule Binder; OC:Approved Drug	1	SM/AB
+OID20388	TFPI	ENSG00000003436	TFPI	protein_coding	4	APPROVAL,PHASE_2	8	AB:Advanced Clinical; AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder; OC:Approved Drug	1	SM/AB
+OID21510	ERBB4	ENSG00000178568	ERBB4	protein_coding	15	APPROVAL,PHASE_1,PHASE_2,PHASE_3,PHASE_4	13	SM:Approved Drug; SM:Structure with Ligand; SM:High-Quality Ligand; SM:High-Quality Pocket; SM:Druggable Family; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; PR:UniProt Ubiquitination; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder; OC:Phase 1 Clinical	1	SM/AB
+OID30787	FN1	ENSG00000115414	FN1	protein_coding	5	PHASE_1,PHASE_1_2,PHASE_2,PHASE_3,WITHDRAWAL	11	SM:Structure with Ligand; SM:Med-Quality Pocket; AB:Advanced Clinical; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder; OC:Approved Drug	1	SM/AB
+OID20774	DAG1	ENSG00000173402	DAG1	protein_coding	0		8	SM:Structure with Ligand; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; AB:Human Protein Atlas loc; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID31320	TIGIT	ENSG00000181847	TIGIT	protein_coding	7	PHASE_1,PHASE_2,PHASE_3	5	AB:Advanced Clinical; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; OC:Phase 1 Clinical	1	SM/AB
+OID30374	CYTL1	ENSG00000170891	CYTL1	protein_coding	0		3	AB:UniProt loc high conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf	0	
+OID31063	PDLIM5	ENSG00000163110	PDLIM5	protein_coding	0		4	AB:Human Protein Atlas loc; PR:UniProt Ubiquitination; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID30160	NFKB1	ENSG00000109320	NFKB1	protein_coding	1	PHASE_3	9	SM:Advanced Clinical; SM:Structure with Ligand; SM:High-Quality Ligand; SM:Druggable Family; AB:GO CC high conf; PR:UniProt Ubiquitination; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder	1	SM/AB
+OID21045	RGMB	ENSG00000174136	RGMB	protein_coding	0		6	SM:Structure with Ligand; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID31045	PCDH12	ENSG00000113555	PCDH12	protein_coding	0		3	AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM	0	
+OID20375	TIMD4	ENSG00000145850	TIMD4	protein_coding	0		5	SM:Structure with Ligand; AB:UniProt loc high conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf; AB:Human Protein Atlas loc	0	
+OID20111	BMP6	ENSG00000153162	BMP6	protein_coding	0		5	SM:Med-Quality Pocket; AB:UniProt loc high conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf; PR:Small Molecule Binder	0	
+OID21477	TJAP1	ENSG00000137221	TJAP1	protein_coding	0		5	AB:UniProt loc high conf; AB:UniProt loc med conf; AB:GO CC med conf; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID21212	NFKBIE	ENSG00000146232	NFKBIE	protein_coding	0		2	PR:Database Ubiquitination; PR:Half-life Data	0	
+OID20321	RNASET2	ENSG00000026297	RNASET2	protein_coding	0		4	AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; PR:Database Ubiquitination	0	
+OID20834	NOS3	ENSG00000164867	NOS3	protein_coding	2	PHASE_2,PHASE_3	9	SM:Advanced Clinical; SM:Structure with Ligand; SM:High-Quality Ligand; SM:High-Quality Pocket; SM:Druggable Family; AB:GO CC high conf; AB:UniProt loc med conf; PR:Database Ubiquitination; PR:Small Molecule Binder	1	SM/AB
+OID20121	CCL27	ENSG00000213927	CCL27	protein_coding	0		4	AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; PR:Database Ubiquitination	0	
+OID21030	CCL19	ENSG00000172724	CCL19	protein_coding	0		3	AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM	0	
+OID30499	CEMIP2	ENSG00000135048	CEMIP2	protein_coding	0		4	AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; PR:Database Ubiquitination	0	
+OID30396	COL15A1	ENSG00000204291	COL15A1	protein_coding	2	WITHDRAWAL	5	AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; OC:Approved Drug	1	other
+OID21166	RAD23B	ENSG00000119318	RAD23B	protein_coding	0		3	SM:Structure with Ligand; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID20726	ANGPTL2	ENSG00000136859	ANGPTL2	protein_coding	0		3	AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf	0	
+OID20066	GRK5	ENSG00000198873	GRK5	protein_coding	0		8	SM:Structure with Ligand; SM:High-Quality Ligand; SM:Druggable Family; AB:GO CC high conf; AB:UniProt loc med conf; AB:Human Protein Atlas loc; PR:Database Ubiquitination; PR:Small Molecule Binder	1	SM/AB
+OID30233	FSHB	ENSG00000131808	FSHB	protein_coding	0		4	SM:Structure with Ligand; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM	0	
+OID30321	UBE2L6	ENSG00000156587	UBE2L6	protein_coding	0		4	SM:Structure with Ligand; PR:UniProt Ubiquitination; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID30801	ZPR1	ENSG00000109917	ZPR1	protein_coding	0		2	PR:Database Ubiquitination; PR:Half-life Data	0	
+OID31467	PHLDB1	ENSG00000019144	PHLDB1	protein_coding	0		3	AB:Human Protein Atlas loc; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID31316	CCND2	ENSG00000118971	CCND2	protein_coding	0		4	SM:High-Quality Ligand; SM:Druggable Family; PR:UniProt Ubiquitination; PR:Database Ubiquitination	1	SM/AB
+OID30701	APOF	ENSG00000175336	APOF	protein_coding	0		3	AB:UniProt loc high conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf	0	
+OID20825	GLT8D2	ENSG00000120820	GLT8D2	protein_coding	0		2	AB:UniProt SigP or TMHMM; PR:Database Ubiquitination	0	
+OID31506	BRAP	ENSG00000089234	BRAP	protein_coding	0		2	PR:Database Ubiquitination; PR:Half-life Data	0	
+OID30578	ERP29	ENSG00000089248	ERP29	protein_coding	0		3	AB:UniProt SigP or TMHMM; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID20592	TNFSF11	ENSG00000120659	TNFSF11	protein_coding	1	PHASE_4	6	SM:High-Quality Ligand; AB:Approved Drug; AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; PR:Small Molecule Binder	1	SM/AB
+OID30568	NUMB	ENSG00000133961	NUMB	protein_coding	0		6	AB:UniProt loc high conf; AB:GO CC high conf; AB:Human Protein Atlas loc; PR:UniProt Ubiquitination; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID21207	FES	ENSG00000182511	FES	protein_coding	0		9	SM:Structure with Ligand; SM:High-Quality Ligand; SM:Med-Quality Pocket; SM:Druggable Family; AB:UniProt loc med conf; AB:GO CC med conf; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder	1	SM/AB
+OID31445	SLC9A3R2	ENSG00000065054	NHERF2	protein_coding	0		5	AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt loc med conf; AB:Human Protein Atlas loc; PR:Database Ubiquitination	0	
+OID31157	CTRL	ENSG00000141086	CTRL	protein_coding	0		3	SM:High-Quality Ligand; AB:UniProt SigP or TMHMM; PR:Small Molecule Binder	1	SM/AB
+OID20381	GP1BA	ENSG00000185245	GP1BA	protein_coding	1	PHASE_2	4	SM:Structure with Ligand; AB:GO CC high conf; AB:UniProt SigP or TMHMM; OC:Advanced Clinical	1	other
+OID30968	SEZ6	ENSG00000063015	SEZ6	protein_coding	0		4	AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf; PR:Half-life Data	0	
+OID20204	SOST	ENSG00000167941	SOST	protein_coding	4	PHASE_1,PHASE_2,PHASE_3,PHASE_4	6	SM:High-Quality Ligand; AB:Approved Drug; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; PR:Small Molecule Binder	1	SM/AB
+OID20589	HEXIM1	ENSG00000186834	HEXIM1	protein_coding	0		3	SM:Med-Quality Pocket; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID30348	FAM20A	ENSG00000108950	FAM20A	protein_coding	0		4	SM:Structure with Ligand; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf	0	
+OID30556	CD226	ENSG00000150637	CD226	protein_coding	0		5	AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; AB:Human Protein Atlas loc; PR:Database Ubiquitination	0	
+OID20782	FSTL3	ENSG00000070404	FSTL3	protein_coding	0		3	AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM	0	
+OID20953	TNFSF14	ENSG00000125735	TNFSF14	protein_coding	2	PHASE_2	5	AB:Advanced Clinical; AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; OC:Advanced Clinical	1	SM/AB
+OID21343	RTBDN	ENSG00000132026	RTBDN	protein_coding	0		3	AB:UniProt loc med conf; AB:UniProt SigP or TMHMM; AB:GO CC med conf	0	
+OID21055	NCAN	ENSG00000130287	NCAN	protein_coding	0		4	AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; PR:Half-life Data	0	
+OID20621	TGFB1	ENSG00000105329	TGFB1	protein_coding	5	PHASE_1_2,PHASE_2,PHASE_3,PHASE_4	11	SM:Structure with Ligand; SM:Med-Quality Pocket; SM:Druggable Family; AB:Advanced Clinical; AB:UniProt loc high conf; AB:GO CC high conf; AB:UniProt SigP or TMHMM; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder; OC:Approved Drug	1	SM/AB
+OID30140	PRKD2	ENSG00000105287	PRKD2	protein_coding	0		7	SM:High-Quality Ligand; SM:Druggable Family; AB:UniProt loc med conf; AB:GO CC med conf; PR:Database Ubiquitination; PR:Half-life Data; PR:Small Molecule Binder	1	SM/AB
+OID21204	MAVS	ENSG00000088888	MAVS	protein_coding	0		4	AB:UniProt SigP or TMHMM; PR:UniProt Ubiquitination; PR:Database Ubiquitination; PR:Half-life Data	0	
+OID20824	LIF	ENSG00000128342	LIF	protein_coding	0		4	SM:Med-Quality Pocket; AB:GO CC high conf; AB:UniProt loc med conf; AB:UniProt SigP or TMHMM	0	
+OID30103	TEF	ENSG00000167074	TEF	protein_coding	0		1	SM:Structure with Ligand	0	

@@ -1,0 +1,7 @@
+# R package versions used in the reference environment (R 4.6.2)
+# Install with: install.packages(c("coloc", "susieR", "TwoSampleMR", "MendelianRandomization", "psych"))
+coloc==5.2.3
+susieR==0.14.2
+TwoSampleMR==0.7.14
+MendelianRandomization==0.10.0
+psych==2.6.9
