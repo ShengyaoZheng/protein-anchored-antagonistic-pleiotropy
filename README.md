@@ -38,6 +38,8 @@ bash run_repro.sh /absolute/path/to/runA
 By default the driver runs with network fallback disabled:
 `HG_DISABLE_LIVE_FALLBACK=1`, `HG_LIVE_FETCH=0`, `HG_LIVE_API=0`, `HG_LIVE_LD=0`. It reads only bundled snapshots in `data/`, writes exclusively under the target directory you pass as argument 1, and never modifies the source code directory.
 
+For bitwise numerical determinism independent of host CPU load and core count, both `run_repro.sh` and `run_figures.sh` export `OPENBLAS_NUM_THREADS=1`, `OMP_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, `BLIS_NUM_THREADS=1`, `VECLIB_MAXIMUM_THREADS=1` and `NUMEXPR_NUM_THREADS=1` before invoking Python or R.
+
 Regenerate all six figures from a completed analysis target folder:
 
 ```bash

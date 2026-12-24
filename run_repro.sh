@@ -1,5 +1,11 @@
 #!/usr/bin/env bash
 set -euo pipefail
+export OPENBLAS_NUM_THREADS=1
+export OMP_NUM_THREADS=1
+export MKL_NUM_THREADS=1
+export BLIS_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1
+export NUMEXPR_NUM_THREADS=1
 HERE="$(cd "$(dirname "$0")" && pwd)"
 TARGET="${1:-$HERE/repro_run_$(date +%Y%m%d_%H%M%S)}"
 mkdir -p "$TARGET/analysis/out" "$TARGET/analysis/susie" "$TARGET/analysis/logs" "$TARGET/analysis/ld_dos_parts"
